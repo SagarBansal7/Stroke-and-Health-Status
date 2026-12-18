@@ -1,0 +1,149 @@
+                                                   The Jenner System               16:38 Friday, December 18, 2026     1
+
+                                                 The CLUSTER Procedure
+                                            Average Linkage Cluster Analysis
+
+                                          Eigenvalues of the Covariance Matrix
+
+                                      Eigenvalue      Difference    Proportion    Cumulative
+
+                               1   3576.57881938   3401.34492284        0.9415        0.9415
+                               2    175.23389654    128.26841690        0.0461        0.9876
+                               3     46.96547965                        0.0124        1.0000
+
+                              Root-Mean-Square Total-Sample Standard Deviation    35.58454
+                                                            
+                               Root-Mean-Square Distance Between Observations    87.16396
+
+                                                    Cluster History
+
+   NCL    --------Clusters Joined--------    FREQ    Norm RMS Dist  Tie
+
+    39    OB28              OB40            2            0.028     
+    38    OB21              OB34            2           0.0409     
+    37    OB18              OB23            2           0.0428     
+    36    OB14              OB32            2           0.0526     
+    35    OB24              OB30            2           0.0706     
+    34    OB10              OB12            2           0.0741     
+    33    OB17              OB26            2           0.0839     
+    32    OB13              OB31            2           0.0889     
+    31    OB25              CL39            3              0.1     
+    30    CL37              OB33            3           0.1018     
+    29    OB20              CL38            3           0.1038     
+    28    OB8               OB37            2           0.1056     
+    27    CL34              CL36            4            0.114     
+    26    CL32              OB39            3           0.1146     
+    25    OB7               OB15            2           0.1254     
+    24    OB9               OB11            2            0.126     
+    23    OB16              CL33            3           0.1492     
+    22    CL29              CL35            5           0.1587     
+    21    OB27              OB38            2           0.1643     
+    20    OB6               CL31            4           0.1648     
+    19    OB3               CL24            3           0.1694     
+    18    CL28              CL23            5            0.177     
+    17    CL26              OB35            4            0.181     
+    16    CL27              CL21            6           0.1865     
+    15    CL25              CL30            5           0.1869     
+    14    OB22              OB29            2           0.1988     
+    13    OB4               CL15            6           0.2118     
+    12    CL22              OB36            6           0.2338     
+    11    CL20              CL12           10           0.2419     
+    10    OB5               CL16            7           0.2441     
+     9    OB1               CL10            8           0.3094     
+     8    CL9               OB19            9           0.3278     
+     7    CL11              CL17           14           0.3317     
+     6    CL13              CL14            8           0.3795     
+     5    CL8               CL7            23            0.419     
+     4    CL19              CL6            11           0.4405     
+     3    CL5               CL18           28           0.5571     
+     2    CL3               OB2            29           0.7936     
+     1    CL2               CL4            40           1.4692     
+
+                                                   The Jenner System               16:38 Friday, December 18, 2026     2
+
+
+                              Cluster Dendrogram
+
+OB1   .XXXXXXXXXXXXXXX   X     X         X                             X
+                    ||   |     |         |                             |
+OB5   .XXXXXXXXXXX  ||   |     |         |                             |
+                 |  ||   |     |         |                             |
+OB10  .XXX X  X  |  ||   |     |         |                             |
+         XXX  |  |  ||   |     |         |                             |
+OB12  .XXX |  |  |  ||   |     |         |                             |
+           XXXX  |  XX   |     |         |                             |
+OB14  .XX  |  |  |  ||   |     |         |                             |
+        XXXX  XXXXXXXXXXXX     |         |                             |
+OB32  .XX  X  |  |  ||   |     |         |                             |
+              |  |  ||   |     |         |                             |
+OB27  .XXXXXXX|  |  ||   |     |         |                             |
+             XX  |  ||   |     |         |                             |
+OB38  .XXXXXXXX  X  X|   |     |         |                             |
+                     |   |     |         |                             |
+OB19  .XXXXXXXXXXXXXXX   |     |         |                             |
+                         |     |         |                             |
+OB6   .XXXXXXX   X   X   |     |         |                             |
+             |   |   |   |     |         |                             |
+OB25  .XXXX  |   |   |   |     |         |                             |
+          |  XXXXX   |   |     |         |                             |
+OB28  .X  |  |   |   |   |     |         |                             |
+       XXXXXXX   |   |   XXXXXXX         |                             |
+OB40  .X  X  X   |   |   |     |         |                             |
+                 |   |   |     |         |                             |
+OB20  .XXXXX X  X|   |   |     |         |                             |
+           | |  |XXXXX   |     XXXXXXXXXXX                             |
+OB21  .XX  | |  ||   |   |     |         |                             |
+        XXXXXX  ||   |   |     |         XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+OB34  .XX  X |  ||   |   |     |         |                             |
+             XXXXX   XXXXX     |         |                             |
+OB24  .XXX   |  ||   |   |     |         |                             |
+         XXXXX  ||   |   |     |         |                             |
+OB30  .XXX   X  ||   |   |     |         |                             |
+                ||   |   |     |         |                             |
+OB36  .XXXXXXXXXXX   |   |     |         |                             |
+                     |   |     |         |                             |
+OB13  .XXXXX  X      |   |     |         |                             |
+          XX  |      |   |     |         |                             |
+OB31  .XXXX|  |      |   |     |         |                             |
+           XXXXXXXXXXX   |     |         |                             |
+OB39  .XXXXX  |      |   |     |         |                             |
+              |      |   |     |         |                             |
+OB35  .XXXXXXXX      X   X     |         |                             |
+                               |         |                             |
+OB8   .XXXXX  X                |         |                             |
+           XXXX                |         |                             |
+OB37  .XXXXX  |                |         |                             |
+              |                |         |                             |
+OB16  .XXXXXXX|                |         |                             |
+             |XXXXXXXXXXXXXXXXXX         |                             |
+OB17  .XXXX  ||                |         |                             |
+          XXXXX                |         |                             |
+OB26  .XXXX  XX                X         |                             |
+                                         |                             |
+OB2   .XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX                             |
+                                                                       |
+OB3   .XXXXXXX           X                                             |
+             |           |                                             |
+OB9   .XXXXXX|           |                                             |
+            XXXXXXXXXXXXXX                                             |
+OB11  .XXXXXXX           |                                             |
+                         |                                             |
+OB4   .XXXXXXXXX       X |                                             |
+               |       | |                                             |
+OB7   .XXXXXX X|       | |                                             |
+            XXX|       | |                                             |
+OB15  .XXXXXX ||       | |                                             |
+              |XXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+OB18  .XX  X  ||       | |                                             |
+        XXXX  XX       XXX                                             |
+OB23  .XX  |  ||       | |                                             |
+           XXXX|       | |                                             |
+OB33  .XXXXX  XX       | |                                             |
+                       | |                                             |
+OB22  .XXXXXXXXX       | |                                             |
+               XXXXXXXXX |                                             |
+OB29  .XXXXXXXXX       X X                                             X
+
+      |    .    |    .    |    .    |    .    |    .    |    .    |    |
+      0                                                           1.4692
+                                Merge Distance                          
