@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cluster_tree",
+  "source_file": "Source Code - Stroke and Health Status.sas",
+  "source_blob_sha": "5f4a703d469f9a7ad52cdec44fe8bb8bca1fd8dd",
+  "source_commit": "26e11eb0846aadd5a0d4689874dfad437664a1bd",
+  "notes": "PROC CLUSTER (average linkage) + PROC TREE nclusters=7 from the source script, lines 8-17 unchanged; the 'stroke' table is built in autoexec.sas from the first 40 rows of the bundled CSV."
+}
